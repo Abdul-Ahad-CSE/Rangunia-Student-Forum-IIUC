@@ -192,16 +192,16 @@ export default function AdminRegisterPage() {
 
               {/* Female Privacy Alert Notification */}
               {femalePrivacyNotice && (
-                <div className="mb-6 p-4 rounded-xl border border-rose-500/40 bg-rose-950/40 text-rose-200 text-sm flex items-start gap-3 animate-in fade-in slide-in-from-top-2">
-                  <ShieldAlert className="w-5 h-5 text-rose-400 shrink-0 mt-0.5" />
+                <div className="mb-6 p-4 rounded-xl border border-rose-200 dark:border-rose-500/40 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-200 text-sm flex items-start gap-3 shadow-xs animate-in fade-in slide-in-from-top-2">
+                  <ShieldAlert className="w-5 h-5 text-rose-600 dark:text-rose-400 shrink-0 mt-0.5" />
                   <div className="space-y-1">
-                    <p className="font-semibold text-rose-300">
-                      Privacy & Confidentiality Notice
+                    <p className="font-bold text-rose-950 dark:text-rose-300 text-sm">
+                      Privacy &amp; Confidentiality Notice
                     </p>
-                    <p className="text-xs leading-relaxed text-zinc-300">
+                    <p className="text-xs leading-relaxed font-semibold text-rose-900 dark:text-zinc-200">
                       &quot;We care about your privacy, please contact with female executives.&quot;
                     </p>
-                    <p className="text-[11px] text-zinc-400">
+                    <p className="text-[11px] text-zinc-600 dark:text-zinc-400 leading-normal">
                       Female executive appointments and registrations are coordinated via our secure offline channel to safeguard member privacy.
                     </p>
                   </div>
@@ -267,7 +267,7 @@ export default function AdminRegisterPage() {
                       }}
                       className={`flex items-center justify-center gap-2 p-3 rounded-xl border text-sm font-semibold transition-all ${
                         selectedGender === "Male"
-                          ? "border-emerald-500 bg-emerald-950/60 text-emerald-300 shadow-md shadow-emerald-950"
+                          ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 shadow-sm shadow-emerald-500/10 dark:shadow-emerald-950"
                           : "border-zinc-200 dark:border-white/10 bg-white dark:bg-white/5 text-zinc-600 dark:text-zinc-400 hover:border-zinc-300 dark:hover:border-white/20"
                       }`}
                     >
@@ -313,7 +313,7 @@ export default function AdminRegisterPage() {
                     >
                       <span className="w-3.5 h-3.5 rounded-full border border-zinc-500" />
                       <span>Female</span>
-                      <span className="text-[10px] bg-rose-500/20 text-rose-300 px-1.5 py-0.5 rounded font-mono flex items-center gap-1 border border-rose-500/20">
+                      <span className="text-[10px] bg-rose-100 dark:bg-rose-500/20 text-rose-700 dark:text-rose-300 px-1.5 py-0.5 rounded font-mono flex items-center gap-1 border border-rose-200 dark:border-rose-500/20">
                         <span>🌸</span>
                         <span>Protected</span>
                       </span>

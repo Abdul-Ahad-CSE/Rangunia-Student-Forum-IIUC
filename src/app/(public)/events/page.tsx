@@ -63,19 +63,19 @@ async function EventsDataContent() {
     <div className="space-y-12">
       {/* Section 1: Upcoming Events */}
       <section className="space-y-6">
-        <div className="flex items-center justify-between border-b border-zinc-200 dark:border-white/10 pb-4">
-          <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-600 dark:text-emerald-400">
+        <div className="flex items-center justify-between gap-4 border-b border-zinc-200 dark:border-white/10 pb-4">
+          <div className="flex items-center gap-2.5 min-w-0 flex-1">
+            <div className="w-8 h-8 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-600 dark:text-emerald-400 shrink-0">
               <Sparkles className="w-4 h-4" />
             </div>
-            <div>
+            <div className="min-w-0">
               <h2 className="text-lg sm:text-xl font-bold text-zinc-900 dark:text-white">Upcoming Events</h2>
               <p className="text-xs text-zinc-600 dark:text-zinc-400">
                 Register and participate in forthcoming sessions
               </p>
             </div>
           </div>
-          <span className="text-xs font-mono text-emerald-800 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-500/20 dark:border-emerald-500/30 px-2.5 py-1 rounded-full">
+          <span className="text-xs font-mono text-emerald-800 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-500/20 dark:border-emerald-500/30 px-2.5 py-1 rounded-full shrink-0 whitespace-nowrap inline-flex items-center">
             {upcomingEvents.length} Upcoming
           </span>
         </div>
@@ -104,19 +104,19 @@ async function EventsDataContent() {
       {/* Section 2: Past Events & Archival Recaps */}
       {pastEvents.length > 0 && (
         <section className="space-y-6 pt-6">
-          <div className="flex items-center justify-between border-b border-zinc-200 dark:border-white/10 pb-4">
-            <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-white/10 flex items-center justify-center text-zinc-500 dark:text-zinc-400">
+          <div className="flex items-center justify-between gap-4 border-b border-zinc-200 dark:border-white/10 pb-4">
+            <div className="flex items-center gap-2.5 min-w-0 flex-1">
+              <div className="w-8 h-8 rounded-lg bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-white/10 flex items-center justify-center text-zinc-500 dark:text-zinc-400 shrink-0">
                 <History className="w-4 h-4" />
               </div>
-              <div>
+              <div className="min-w-0">
                 <h2 className="text-lg sm:text-xl font-bold text-zinc-800 dark:text-zinc-200">Past Events &amp; Recaps</h2>
                 <p className="text-xs text-zinc-600 dark:text-zinc-400">
                   Archive of completed gatherings, symposiums, and photo highlights
                 </p>
               </div>
             </div>
-            <span className="text-xs font-mono text-zinc-600 dark:text-zinc-400 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-white/10 px-2.5 py-1 rounded-full">
+            <span className="text-xs font-mono text-zinc-600 dark:text-zinc-400 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-white/10 px-2.5 py-1 rounded-full shrink-0 whitespace-nowrap inline-flex items-center">
               {pastEvents.length} Concluded
             </span>
           </div>
